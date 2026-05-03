@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FitMove - Platform Edukasi Senam Kesehatan interaktif untuk semua umur. Kuasai teknik kebugaran jasmani dengan video panduan 4K.">
+    <meta name="keywords" content="senam, kesehatan, fitmove, olahraga, kebugaran, edukasi kesehatan, senam aerobik, senam tera">
+    <meta name="author" content="FitMove Team">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fitmove.github.io/">
+    <meta property="og:title" content="FitMove | Premium Health Education">
+    <meta property="og:description" content="Tingkatkan kebugaran jasmani melalui gerakan yang presisi, aman, dan dapat dilakukan kapanpun.">
+    <meta property="og:image" content="https://fitmove.github.io/assets/hero.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://fitmove.github.io/">
+    <meta property="twitter:title" content="FitMove | Premium Health Education">
+    <meta property="twitter:description" content="Tingkatkan kebugaran jasmani melalui gerakan yang presisi, aman, dan dapat dilakukan kapanpun.">
+    <meta property="twitter:image" content="https://fitmove.github.io/assets/hero.png">
+
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <title>FitMove | Premium Health Education</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAV BAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span> FitMove
+            </div>
+            <div class="nav-actions">
+                <div id="nav-public">
+                    <ul class="nav-menu">
+                        <li><a href="#" class="nav-item active" id="nav-btn-home"
+                                onclick="app.showHome(event)">Beranda</a></li>
+                        <li><a href="#promo-section" class="nav-item" onclick="app.showHome()">Edukasi</a></li>
+                    </ul>
+                </div>
+                <button class="btn btn-primary btn-sm btn-glow" id="btn-login-trigger"
+                    onclick="app.showLogin()">Login</button>
+                <button class="btn btn-outline btn-sm" id="btn-logout" style="display:none;">Keluar</button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="app">
+        <!-- HOME VIEW (Landing) -->
+        <section id="view-home" class="view active">
+            <div class="container">
+                <div class="elegant-landing-wrapper">
+                    <div class="landing-content animate-fade-up">
+                        <span class="badge-glow">✨ Platform Kesehatan Masa Depan</span>
+                        <h1 class="landing-title">Ubah Hidup <br><span class="text-gradient">Lebih Sehat.</span></h1>
+                        <p class="landing-desc">Tingkatkan kebugaran jasmani melalui gerakan yang presisi, aman, dan
+                            dapat dilakukan kapanpun. Bergabunglah dengan revolusi kesehatan digital.</p>
+
+                        <div class="elegant-role-buttons">
+                            <button class="btn btn-primary btn-glow" onclick="app.showLogin()">Mulai Sekarang
+                                &rarr;</button>
+                            <button class="btn btn-secondary"
+                                onclick="document.getElementById('promo-section').scrollIntoView({behavior: 'smooth'})">Lihat
+                                Materi</button>
+                        </div>
+                    </div>
+
+                    <div class="landing-visuals">
+                        <div class="visual-blob"></div>
+                        <img src="assets/hero.png" alt="Senam Kebugaran" class="hero-image animate-float">
+
+                        <div class="floating-badge badge-top">
+                            <span class="icon">🏆</span>
+                            <div>
+                                <b>Premium</b><br><small>Quality Content</small>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-bottom">
+                            <span class="icon">🔥</span>
+                            <div>
+                                <b>12k+</b><br><small>Active Users</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advertisement / Edukasi Senam -->
+                <div class="ad-promo-section" id="promo-section">
+                    <div class="ad-content">
+                        <div class="ad-text-area animate-fade-up">
+                            <span class="tag-promo">Edukasi Eksklusif</span>
+                            <h2>Kuasai Teknik <br><span class="text-gradient">Kebugaran Sejati.</span></h2>
+                            <p>Pelajari setiap gerakan dengan detail. FitMove memberikan panduan visual yang mudah
+                                diikuti untuk semua tingkat kebugaran, dari pemula hingga profesional.</p>
+
+                            <div class="ad-features">
+                                <div class="feature-item">
+                                    <span class="f-icon">🎬</span>
+                                    <div>
+                                        <strong>Video 4K Ultra HD</strong>
+                                        <p>Visual jernih untuk setiap gerakan.</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="f-icon">🛡️</span>
+                                    <div>
+                                        <strong>Gerakan Aman</strong>
+                                        <p>Disusun oleh instruktur bersertifikat.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="ad-cards-area">
+                            <div class="ad-card animate-fade-up">
+                                <span class="ad-icon">🔋</span>
+                                <h4>Energi Tanpa Batas</h4>
+                                <p>Tingkatkan stamina Anda setiap hari dengan modul khusus kami.</p>
+                            </div>
+                            <div class="ad-card animate-fade-up" style="border-color: var(--primary);">
+                                <span class="ad-icon">🧠</span>
+                                <h4>Fokus Mental</h4>
+                                <p>Kombinasi gerakan fisik dan latihan pernapasan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOGIN VIEW -->
+        <section id="view-login" class="view">
+            <div class="container"
+                style="display: flex; justify-content: center; align-items: center; min-height: 80vh;">
+                <div class="elegant-login-box glass-panel animate-fade-up">
+                    <div style="text-align: center; margin-bottom: 3rem;">
+                        <span class="logo-icon" style="font-size: 4rem; display: block; margin-bottom: 1rem;">⚡</span>
+                        <h3>Selamat Datang Kembali</h3>
+                        <p style="color: var(--text-secondary);">Silakan masuk ke akun FitMove Anda</p>
+                    </div>
+
+                    <div class="elegant-input-group">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Email Address</label>
+                        <input type="text" placeholder="name@example.com" class="elegant-input">
+
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Password</label>
+                        <input type="password" placeholder="••••••••" class="elegant-input">
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 2rem; font-size: 0.9rem;">
+                        <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                            <input type="checkbox"> Ingat saya
+                        </label>
+                        <a href="#" style="color: var(--primary);">Lupa password?</a>
+                    </div>
+
+                    <div style="display: grid; gap: 1rem;">
+                        <button class="btn btn-primary btn-glow" style="width: 100%;" onclick="app.login('user')">Masuk
+                            Sekarang</button>
+                        <div class="divider"><span>Atau</span></div>
+                        <button class="btn btn-outline" style="width: 100%;" onclick="app.login('admin')">Login sebagai
+                            Admin</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- USER DASHBOARD VIEW -->
+        <section id="view-user" class="view">
+            <div class="container">
+                <div class="dashboard-container">
+                    <!-- Side Nav -->
+                    <nav class="side-nav">
+                        <div class="side-item active" onclick="app.showHome()" title="Beranda">
+                            <span class="nav-indicator"></span>
+                            <span class="nav-icon">🏠</span>
+                        </div>
+                        <div class="side-item" onclick="app.showStatsModal()" title="Statistik">
+                            <span class="nav-indicator"></span>
+                            <span class="nav-icon">📊</span>
+                        </div>
+                        <div class="side-item" onclick="app.scrollToBMI()" title="BMI Calculator">
+                            <span class="nav-indicator"></span>
+                            <span class="nav-icon">⚖️</span>
+                        </div>
+                        <div class="side-item" onclick="app.scrollToSchedule()" title="Workout Planner">
+                            <span class="nav-indicator"></span>
+                            <span class="nav-icon">📅</span>
+                        </div>
+                        <div class="side-item" onclick="app.showSettingsModal()" title="Pengaturan">
+                            <span class="nav-indicator"></span>
+                            <span class="nav-icon">⚙️</span>
+                        </div>
+                        <div class="side-item" onclick="app.toggleTheme()" title="Ganti Tema">
+                            <span class="nav-indicator"></span>
+                            <span class="nav-icon">🌓</span>
+                        </div>
+                    </nav>
+
+                    <!-- Main Content -->
+                    <div class="main-dashboard">
+                        <header class="dash-header">
+                            <div class="welcome">
+                                <h2>Halo, <span id="dash-user-name">Lionel Messi</span> ✨</h2>
+                                <div class="user-level-badge">
+                                    <span class="level-tag">Level <span id="user-level">1</span></span>
+                                    <span class="points-tag"><span id="user-points">0</span> XP</span>
+                                    <span class="streak-tag">🔥 <span id="user-streak">0</span> Days</span>
+                                </div>
+                            </div>
+                            <div class="search-box">
+                                <input type="text" id="dash-search" placeholder="Cari modul senam..."
+                                    oninput="app.handleDashSearch(this.value)" />
+                            </div>
+                        </header>
+
+                        <!-- Stats -->
+                        <div class="dash-grid">
+                            <div class="glass-card animate-fade-up">
+                                <h4>Calories</h4>
+                                <h3 id="stat-calories">1,428 <small>kkal</small></h3>
+                                <div style="color: var(--primary); font-size: 0.8rem; margin-top: 0.5rem;">Target: 2,000</div>
+                            </div>
+                            <div class="glass-card animate-fade-up" style="animation-delay: 0.1s;">
+                                <h4>Water Intake</h4>
+                                <h3 id="stat-water">0 <small>L</small></h3>
+                                <div style="display: flex; gap: 5px; margin-top: 0.5rem;">
+                                    <button class="btn btn-primary btn-sm" onclick="app.addWater(0.25)" style="padding: 2px 8px;">+250ml</button>
+                                    <button class="btn btn-outline btn-sm" onclick="app.resetWater()" style="padding: 2px 8px;">Reset</button>
+                                </div>
+                            </div>
+                            <div class="glass-card animate-fade-up" style="animation-delay: 0.2s;">
+                                <h4>Steps</h4>
+                                <h3 id="stat-steps">9,886</h3>
+                                <div style="color: var(--secondary); font-size: 0.8rem; margin-top: 0.5rem;">Target: 10,000</div>
+                            </div>
+                            <div class="glass-card animate-fade-up" style="animation-delay: 0.3s;">
+                                <h4>BMI Status</h4>
+                                <h3 id="stat-bmi-val">-</h3>
+                                <div id="stat-bmi-label" style="font-size: 0.8rem; margin-top: 0.5rem;">Input data profil</div>
+                            </div>
+                        </div>
+
+                        <!-- Middle Row -->
+                        <div style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 2.5rem; margin-bottom: 4rem;">
+                            <div class="glass-card analytics-panel">
+                                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                                    <div>
+                                        <h3 style="font-size: 1.8rem;">Health Analytics</h3>
+                                        <p style="font-size: 0.85rem; color: var(--text-secondary);">Performa aktivitas 7 hari terakhir</p>
+                                    </div>
+                                    <div style="display: flex; gap: 10px;">
+                                        <button class="btn btn-outline btn-sm active" id="btn-chart-activity" onclick="app.switchChart('activity')">Activity</button>
+                                        <button class="btn btn-outline btn-sm" id="btn-chart-weight" onclick="app.switchChart('weight')">Weight</button>
+                                    </div>
+                                </div>
+                                
+                                <div style="display: grid; grid-template-columns: 3fr 1fr; gap: 2rem;">
+                                    <div id="activity-chart" style="height: 250px; position: relative;"></div>
+                                    
+                                    <div class="stats-sidebar" style="display: flex; flex-direction: column; gap: 1rem; justify-content: center; border-left: 1px solid var(--glass-border); padding-left: 2rem;">
+                                        <div class="mini-stat">
+                                            <span style="font-size: 0.7rem; color: var(--text-muted); display: block;">AVERAGE</span>
+                                            <strong style="font-size: 1.4rem; color: var(--primary);" id="chart-avg">72%</strong>
+                                        </div>
+                                        <div class="mini-stat">
+                                            <span style="font-size: 0.7rem; color: var(--text-muted); display: block;">PEAK</span>
+                                            <strong style="font-size: 1.4rem; color: var(--accent);" id="chart-peak">90%</strong>
+                                        </div>
+                                        <div class="mini-stat">
+                                            <span style="font-size: 0.7rem; color: var(--text-muted); display: block;">STATUS</span>
+                                            <strong style="font-size: 0.9rem; color: var(--secondary);" id="chart-status">Meningkat</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="glass-card bmi-calculator">
+                                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                                    <h3>BMI Calculator</h3>
+                                    <span class="icon" style="font-size: 1.5rem;">⚖️</span>
+                                </div>
+                                <div style="margin: 1rem 0; display: grid; gap: 1rem;">
+                                    <div class="form-group">
+                                        <label>Berat (kg)</label>
+                                        <input type="number" id="bmi-weight" class="elegant-input" placeholder="70">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Tinggi (cm)</label>
+                                        <input type="number" id="bmi-height" class="elegant-input" placeholder="170">
+                                    </div>
+                                    <button class="btn btn-primary btn-glow" style="width: 100%;" onclick="app.calculateBMI()">Hitung BMI</button>
+                                </div>
+                                <div id="bmi-result" class="glass-card" style="display: none; background: rgba(var(--primary-rgb), 0.1); border-color: var(--primary); padding: 1rem;">
+                                    <h4 id="bmi-score" style="margin: 0; font-size: 1.5rem;">-</h4>
+                                    <p id="bmi-desc" style="font-size: 0.85rem; margin: 5px 0 0;"></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Schedule Row -->
+                        <div class="full-row animate-fade-up" style="margin-bottom: 40px;">
+                            <div class="glass-panel" style="padding: 2.5rem;">
+                                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                                    <div style="display: flex; align-items: center; gap: 1rem;">
+                                        <div style="font-size: 2.5rem;">📅</div>
+                                        <div>
+                                            <h3 style="font-size: 1.8rem; margin: 0;">Workout Planner</h3>
+                                            <p style="color: var(--text-secondary); font-size: 0.9rem;">Kelola jadwal latihan rutin Anda</p>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm" onclick="app.showAddScheduleModal()">+ Buat Jadwal</button>
+                                </div>
+                                
+                                <div id="user-schedule-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem;">
+                                    <!-- Schedules will be injected here -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Instructions -->
+                        <div class="full-row">
+                            <h3 style="font-size: 2rem; margin-bottom: 2rem;">Teknik Gerakan Dasar</h3>
+                            <div class="instruction-grid">
+                                <div class="instruction-card glass-panel animate-fade-up"
+                                    onclick="app.openInstruction('kepala')">
+                                    <div class="i-icon">💆‍♂️</div>
+                                    <h4>Kepala</h4>
+                                </div>
+                                <div class="instruction-card glass-panel animate-fade-up" style="animation-delay: 0.1s;"
+                                    onclick="app.openInstruction('tangan')">
+                                    <div class="i-icon">💪</div>
+                                    <h4>Tangan</h4>
+                                </div>
+                                <div class="instruction-card glass-panel animate-fade-up" style="animation-delay: 0.2s;"
+                                    onclick="app.openInstruction('badan')">
+                                    <div class="i-icon">🧍‍♂️</div>
+                                    <h4>Badan</h4>
+                                </div>
+                                <div class="instruction-card glass-panel animate-fade-up" style="animation-delay: 0.3s;"
+                                    onclick="app.openInstruction('kaki')">
+                                    <div class="i-icon">🦵</div>
+                                    <h4>Kaki</h4>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Courses -->
+                        <div class="full-row">
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                                <h3 style="font-size: 2rem;">Modul Senam Eksklusif</h3>
+                                <button class="btn btn-outline btn-sm">Lihat Semua</button>
+                            </div>
+                            <div class="course-grid" id="user-module-grid">
+                                <!-- Modul Utama -->
+                                <div class="course-card animate-fade-up">
+                                    <div class="course-img">
+                                        <iframe src="https://www.youtube.com/embed/vSThNlE1snE?rel=0"
+                                            allowfullscreen></iframe>
+                                    </div>
+                                    <div class="course-content">
+                                        <span class="tag tag-beginner">Pemula</span>
+                                        <h4>Aerobik Ringan</h4>
+                                        <button class="btn btn-primary btn-sm"
+                                            style="width: 100%; margin-top: 1rem;">Mulai Latihan</button>
+                                    </div>
+                                </div>
+                                <div class="course-card animate-fade-up" style="animation-delay: 0.1s;">
+                                    <div class="course-img">
+                                        <iframe src="https://www.youtube.com/embed/Alduh1sDz1c?rel=0"
+                                            allowfullscreen></iframe>
+                                    </div>
+                                    <div class="course-content">
+                                        <span class="tag tag-senior">Keluarga</span>
+                                        <h4>Senam Tera</h4>
+                                        <button class="btn btn-primary btn-sm"
+                                            style="width: 100%; margin-top: 1rem;">Mulai Latihan</button>
+                                    </div>
+                                </div>
+                                <div class="course-card animate-fade-up" style="animation-delay: 0.2s;">
+                                    <div class="course-img">
+                                        <iframe src="https://www.youtube.com/embed/uTo2m16eJqI?rel=0"
+                                            allowfullscreen></iframe>
+                                    </div>
+                                    <div class="course-content">
+                                        <span class="tag tag-pro">Intens</span>
+                                        <h4>HIIT Cardio</h4>
+                                        <button class="btn btn-primary btn-sm"
+                                            style="width: 100%; margin-top: 1rem;">Mulai Latihan</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Profile Info Section -->
+                        <div class="glass-card profile-card animate-fade-up" style="margin-top: 4rem;">
+                            <img id="profile-display-img" src="https://i.pravatar.cc/150?u=lionel" alt="Profile"
+                                class="profile-img">
+                            <div style="flex: 1;">
+                                <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.5rem;">
+                                    <span class="badge-glow">Premium Member</span>
+                                    <div id="badge-container" style="display: flex; gap: 5px;"></div>
+                                </div>
+                                <h2 id="profile-display-name" style="font-size: 2.5rem;">Lionel Messi</h2>
+                                <div class="profile-stats">
+                                    <div><span>Weight</span><strong id="profile-display-weight">75 kg</strong></div>
+                                    <div><span>Height</span><strong id="profile-display-height">170 cm</strong></div>
+                                    <div><span>Age</span><strong id="profile-display-age">36 yrs</strong></div>
+                                </div>
+                            </div>
+                            <button class="btn btn-secondary" onclick="app.showSettingsModal()">Edit Profil</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ADMIN DASHBOARD VIEW -->
+        <section id="view-admin" class="view">
+            <div class="container">
+                <div class="glass-panel"
+                    style="padding: 4rem; margin-bottom: 3rem; background: linear-gradient(to right, var(--bg-card), var(--primary-glow));">
+                    <h2 style="font-size: 3rem;">Admin Central Control ⚙️</h2>
+                    <p style="color: var(--text-secondary); font-size: 1.2rem;">Kelola konten, modul, dan pantau metrik
+                        performa sistem.</p>
+                </div>
+
+                <div class="admin-stats" style="margin-bottom: 4rem;">
+                    <div class="a-stat glass-panel">
+                        <h2 id="admin-stat-users">1,450</h2>
+                        <p>Total Pengguna Aktif</p>
+                    </div>
+                    <div class="a-stat glass-panel">
+                        <h2 id="admin-stat-modules">0</h2>
+                        <p>Modul Edukasi</p>
+                    </div>
+                    <div class="a-stat glass-panel">
+                        <h2 id="admin-stat-views">8.4k</h2>
+                        <p>Total Views</p>
+                    </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr; gap: 3rem;">
+                    <div class="glass-panel admin-panel">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                            <h3>Manajemen Modul</h3>
+                            <button class="btn btn-primary btn-sm add-module">+ Tambah Modul</button>
+                        </div>
+                        <ul class="admin-list" id="admin-module-list">
+                            <!-- JS will inject here -->
+                        </ul>
+                    </div>
+
+                    <div class="glass-panel admin-panel">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                            <h3>Leaderboard Pengguna</h3>
+                            <span class="badge-glow">Top 5 Performer</span>
+                        </div>
+                        <table class="modern-table">
+                            <thead>
+                                <tr>
+                                    <th>Rank</th>
+                                    <th>User</th>
+                                    <th>Level</th>
+                                    <th>XP</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-leaderboard">
+                                <!-- JS will inject here -->
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="glass-panel admin-panel">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                            <h3>Aktivitas Terbaru</h3>
+                            <div class="search-box" style="width: 300px; margin: 0;">
+                                <input type="text" id="activity-filter" placeholder="Filter nama atau modul..." oninput="app.filterActivities(this.value)" />
+                            </div>
+                        </div>
+                        <table class="modern-table">
+                            <thead>
+                                <tr>
+                                    <th>User</th>
+                                    <th>Modul</th>
+                                    <th>Waktu</th>
+                                    <th>Durasi</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="admin-activity-list">
+                                <!-- JS will inject here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INSTRUCTION DETAIL VIEW -->
+        <section id="view-instruction" class="view">
+            <div class="container">
+                <div style="display: flex; align-items: center; gap: 2rem; margin-bottom: 4rem;">
+                    <button class="btn btn-secondary btn-sm" onclick="app.closeInstruction()">&leftarrow;
+                        Kembali</button>
+                    <h2 id="instruction-title" style="font-size: 3rem; margin: 0;"></h2>
+                </div>
+
+                <div id="instruction-body">
+                    <!-- Steps injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CRUD MODAL -->
+        <div id="crud-modal" class="modal-overlay">
+            <div class="modal-content glass-panel">
+                <button class="modal-close" onclick="app.closeModal('crud-modal')">&times;</button>
+                <h3 id="modal-title" style="margin-bottom: 2rem;"></h3>
+                <form id="crud-form">
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="logo" style="justify-content: center; margin-bottom: 2rem;">⚡ FitMove</div>
+            <p>&copy; 2026 FitMove Ecosystem. Designed for a healthier future.</p>
+            <div style="margin-top: 1rem; display: flex; justify-content: center; gap: 2rem;">
+                <a href="#" style="color: var(--text-muted);">Privacy</a>
+                <a href="#" style="color: var(--text-muted);">Terms</a>
+                <a href="#" style="color: var(--text-muted);">Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+
+</html>
